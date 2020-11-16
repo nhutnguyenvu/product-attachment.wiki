@@ -1,1 +1,1 @@
-Please contact to nhutnguyenv@gmail.com or nhutnguyen (skype) if you have any questions
+Please contact to nhutnguyenv@gmail.com or nhutnguyenvu (skype) if you have any questions
