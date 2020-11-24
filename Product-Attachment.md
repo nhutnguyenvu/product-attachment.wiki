@@ -1,0 +1,1 @@
+This is the guide page for the product attachment
